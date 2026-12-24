@@ -9,14 +9,23 @@ Java, Github, Visual Studio Code
 
 **Concepts**
 -Variables and data types
+
 -Conditional statements
+
 -Loops and iteration
+
 -Methods and functions
+
 -Arrays
+
 -User input and output
+
 -Object-oriented programming 
+
 -Classes and objects
+
 -Stacks and Queues
+
 -Debugging and error handling
 
 **Projects**
