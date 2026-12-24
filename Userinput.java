@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 
-public class AssignmentONE {
+public class Userinput {
     public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in);
         
