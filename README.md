@@ -38,7 +38,7 @@ Java, Github, Visual Studio Code
 An object-oriented Java program that models Valorant agents using custom classes and objects. Demonstrates the 
 organization and representation of related data through object-oriented programming. 
 
-**Student Records **
+**Student Records**
 
 A Java program that stores student information, including names, graduation years, GPAs, and student IDs. Implements methods to
 determine honors eligibility and randomly select a student to receive free lunch. 
