@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class HwFourDebug {
+public class debug2 {
     public static void main(String[] args) throws Exception {
        //Create me an array named "nameArray" that is a string and has 4 values in it, give me 4 names of people or animals you care about
         String [] arr1 = {"Lucy" , "Lindsay", "Zach" , "Wyatt"}; 
