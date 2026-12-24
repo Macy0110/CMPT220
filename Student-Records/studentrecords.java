@@ -1,5 +1,5 @@
 import java.util.Random;
-public class HWSIX {
+public class studentrecords {
     public static void main(String[] args) throws Exception {
        Student s1= new Student("Zach", "2029", 3.9, 1234);
        Student s2 = new Student("Macy", "2028", 3.7, 2345); 
