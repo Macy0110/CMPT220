@@ -1,11 +1,11 @@
 - Software Development I, Spring 2026 (Java)
 
-  **Overview**:
-  This repository contains programming assignments and projects I completed during CMPT 220: Software Development I at Marist University. The coursework focuses
-  on developing foundational programming skills, computational thinking, problem-solving, and object-oriented programming using Java.
+**Overview**:
+This repository contains programming assignments and projects I completed during CMPT 220: Software Development I at Marist University. The coursework focuses
+on developing foundational programming skills, computational thinking, problem-solving, and object-oriented programming using Java.
 
-  **Technologies**:
-  Java, Github, Visual Studio Code
+**Technologies**:
+Java, Github, Visual Studio Code
 
 **Concepts**
 -Variables and data types
@@ -44,5 +44,6 @@ Through these projects and assignments, I was able to develop the ability to:
 -Apply programming concepts to real-world scenarios. 
 
 Macy Robbins 
+
 B.S. Data Science and Analytics 
 Marist University | Expected May 2028
