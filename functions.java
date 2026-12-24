@@ -1,4 +1,4 @@
-public class HWFIVE {
+public class functions {
     public static void main(String[] args) throws Exception {
        //I want to create a function that could be implemented in valorant to let the user know
        //they are low in bullets and might want to re load soon 
