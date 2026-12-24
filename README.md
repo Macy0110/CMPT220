@@ -5,7 +5,7 @@
 This repository contains programming assignments and projects I completed during CMPT 220: Software Development I at Marist University. The coursework focuses
 on developing foundational programming skills, computational thinking, problem-solving, and object-oriented programming using Java.
 
-**Technologies:**:
+**Technologies:**
 
 Java, Github, Visual Studio Code
 
