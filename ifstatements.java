@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 // Macy Robbins, Data Science and Analytics Major 
 import java.util.Scanner; 
-public class AssignmentTWO {
+public class ifstatements {
     public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in);
         
