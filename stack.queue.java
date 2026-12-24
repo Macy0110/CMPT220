@@ -2,7 +2,7 @@ import java.util.Stack;
 import java.util.Queue; 
 import java.util.LinkedList; 
 import java.util.Collections; 
-public class HwEight {
+public class stack.queue {
     public static void main(String[] args) throws Exception {
         /*
 Remember that stacks/queues/linkedlists all work super similarly to arraylists, so i bet you $10 you could reference earlier HW if you get stuck....
