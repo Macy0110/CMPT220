@@ -1,6 +1,6 @@
 import java.util.Scanner; 
 import java.util.*; 
-public class HwFour {
+public class loops {
     public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in); 
     //Don't let the size of this scare you! no matter how big an array is, it all works the same!
