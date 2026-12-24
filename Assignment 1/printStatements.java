@@ -1,6 +1,6 @@
 //always start with importing our scanner so we can use it!
 import java.util.Scanner;
-public class App {
+public class pringStatements {
  public static void main(String[] args) {
  //finish this one for me by receiving and printing the user's age back to them
  System.out.println("How old are you? ");
