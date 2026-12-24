@@ -46,4 +46,5 @@ Through these projects and assignments, I was able to develop the ability to:
 Macy Robbins 
 
 B.S. Data Science and Analytics 
+
 Marist University | Expected May 2028
